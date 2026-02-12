@@ -1,0 +1,10 @@
+transformers
+pillow
+fastapi
+requests
+uvicorn
+torch
+onnxruntime
+numpy
+onnx
+onnxsim
